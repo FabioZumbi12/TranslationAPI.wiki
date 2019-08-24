@@ -2,7 +2,6 @@
 
 
 **plugin.yml**:  
-Add this to your plugin.yml
 ```yml
 softdepend: [TranslationAPI]
 ```
