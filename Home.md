@@ -4,7 +4,7 @@ This plugin allow other plugins to translate everything to server language, all 
 
 ## Maven Setup
 Repository:
-```
+```xml
 <repositories>  
   <repository>  
     <id>translationapi-repo</id>  
@@ -13,7 +13,7 @@ Repository:
 </repositories>  
 ```
 Dependency:
-```
+```xml
 <dependencies>   
   <dependency>  
     <groupId>br.net.fabiozumbi12</groupId>  
