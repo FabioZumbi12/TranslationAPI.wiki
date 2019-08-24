@@ -13,6 +13,7 @@ Available Methods to translate your texts.
      */
     public String translateCustomText(String category, String text, String from, boolean save)
 
+
     /**
      * Translation for custom Texts or Messages like a plugin or specific messages
      * @param category The plugin name or category
@@ -24,6 +25,7 @@ Available Methods to translate your texts.
      */
     public String translateCustomText(String category, String text, String from, String to, boolean save)
 
+
     /**
      * Translate some text
      * @param text The text to translate
@@ -32,6 +34,7 @@ Available Methods to translate your texts.
      * @return Translated text
      */
     public String translateText(String text, String from, boolean save) 
+
 
     /**
      * Translate some text
@@ -43,6 +46,7 @@ Available Methods to translate your texts.
      */
     public String translateText(String text, String from, String to, boolean save)
 
+
     /**
      * Translate material name
      * @param material The Material
@@ -51,6 +55,7 @@ Available Methods to translate your texts.
      * @return Translated text
      */
     public String translateItem(Material material, String from, boolean save)
+
 
     /**
      * Translate material name
@@ -62,6 +67,7 @@ Available Methods to translate your texts.
      */
     public String translateItem(Material material, String from, String to, boolean save) 
 
+
     /**
      * Translate entity types
      * @param entityType The entity type
@@ -70,6 +76,7 @@ Available Methods to translate your texts.
      * @return Translated text
      */
     public String translateEntity(EntityType entityType, String from, boolean save)
+
 
     /**
      * Translate entity types
@@ -81,6 +88,7 @@ Available Methods to translate your texts.
      */
     public String translateEntity(EntityType entityType, String from, String to, boolean save)
 
+
     /**
      * Translate some custom type, normally separated with _ (underline)
      * @param typeName The custom type name
@@ -89,6 +97,7 @@ Available Methods to translate your texts.
      * @return Translated text
      */
     public String translateCustomType(String typeName, String from, boolean save)
+
 
     /**
      * Translate some custom type, normally separated with _ (underline)
@@ -99,4 +108,5 @@ Available Methods to translate your texts.
      * @return Translated text
      */
     public String translateCustomType(String typeName, String from, String to, boolean save)
+
 ```
