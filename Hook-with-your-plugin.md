@@ -1,12 +1,14 @@
 ## Hook into Translation API
 
-**plugin.yml**:
+
+**plugin.yml**:  
 Add this to your plugin.yml
 ```
 softdepend: [TranslationAPI]
 ```
 
-**In your main class**:
+
+**In your main class**:  
 ```
 import br.net.fabiozumbi12.translationapi.TranslationAPI;
 import br.net.fabiozumbi12.translationapi.TranslationCore;
