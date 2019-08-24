@@ -2,7 +2,7 @@
 
 Available Methods to translate your texts.
 
-```
+```java
     /**
      * Translation for custom Texts or Messages like a plugin or specific messages
      * @param category The plugin name or category
